@@ -12,6 +12,19 @@ It talks to T3 Code through the same client API its own web and mobile clients u
 
 Independent project. Not affiliated with T3 Code, Logitech or Elgato. T3 Code is MIT; this plugin is MIT.
 
+## Download
+
+Get the latest build from [Releases](https://github.com/joaokogs/t3ring/releases/latest):
+
+| Asset | What it is |
+| --- | --- |
+| [`T3Rings.lplug4`](https://github.com/joaokogs/t3ring/releases/latest/download/T3Rings.lplug4) | The plugin package. Install it on the computer that has the ring/keypad. |
+| [`T3Rings-0.1.0.zip`](https://github.com/joaokogs/t3ring/releases/latest/download/T3Rings-0.1.0.zip) | The package plus `INSTALL.txt` and this README. |
+| [`T3Rings-ActionsRing.lp5`](https://github.com/joaokogs/t3ring/releases/latest/download/T3Rings-ActionsRing.lp5) | Default profile for the MX Creative Actions Ring. |
+| [`T3Rings-MXCreativeKeypad.lp5`](https://github.com/joaokogs/t3ring/releases/latest/download/T3Rings-MXCreativeKeypad.lp5) | Default profile for the MX Creative Keypad. |
+
+Each computer needs its own pair link; do not copy `settings.json` between machines.
+
 ## How it works
 
 1. **Pair once.** In T3 Code open **Settings → Sharing & access** and create a pair link. Press **Settings** on the ring (or run the plugin's Settings action) and paste the link.
@@ -44,8 +57,10 @@ For development, `dotnet build src/T3RingsPlugin.csproj` (Debug) writes a `T3Rin
 
 ## Install
 
-1. Run `npm run deploy`, or install `dist/T3Rings.lplug4` with LogiPluginTool (`LogiPluginTool install dist/T3Rings.lplug4`). If double-clicking the package opens an installer prompt, let it finish.
-2. In Logi Options+, open the **T3 Code** app profile and pick **T3 Rings** on the Actions Ring, or add any of the actions manually. If Options+ already made a T3 Code profile for another plugin (for example Turnkey), switch that app's profile to **T3 Rings**.
+Requires Logi Options+ with Logi Plugin Service 6.4 or newer.
+
+1. Download `T3Rings.lplug4` from [Releases](https://github.com/joaokogs/t3ring/releases/latest/download/T3Rings.lplug4) and install it: double-click the file, or run `LogiPluginTool install T3Rings.lplug4`. Let the installer prompt finish. From source, `npm run deploy` does the same after building.
+2. In Logi Options+, open the **T3 Code** app profile and pick **T3 Rings** on the Actions Ring, or add any of the actions manually. If Options+ already made a T3 Code profile for another plugin (for example Turnkey), switch that app's profile to **T3 Rings**. If the profile is missing, import `T3Rings-ActionsRing.lp5` or `T3Rings-MXCreativeKeypad.lp5` from the same release.
 3. Open **Settings → Sharing & access** in T3 Code, create a pair link, then press **T3 Rings Settings** (on the ring) and paste the link into the page that opens.
 
 If the browser page doesn't open, the plugin log is at
