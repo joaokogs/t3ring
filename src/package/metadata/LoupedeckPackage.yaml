@@ -1,0 +1,46 @@
+# ==================================================================================================
+# GENERAL SETTINGS
+# ==================================================================================================
+
+type: plugin4
+
+name: T3Rings
+
+displayName: T3 Rings
+
+description: New Thread, Commit, Push and Create PR for T3 Code on the Logitech Actions Ring and MX Creative Keypad. Pairs with T3 Code through its own client API. Not affiliated with T3 Code or Logitech.
+
+pluginFileName: T3RingsPlugin.dll
+
+version: 0.1.0
+
+author: T3 Rings
+
+copyright: Copyright (c) 2026 T3 Rings. MIT License.
+
+# ==================================================================================================
+# PLUGIN PROPERTIES
+# ==================================================================================================
+
+pluginFolderWin: bin
+
+pluginFolderMac: bin
+
+supportedDevices:
+    - LoupedeckCtFamily
+    - MxCreativeKeypad
+
+pluginCapabilities:
+    - HasApplication
+
+minimumLoupedeckVersion: 6.4
+
+# ==================================================================================================
+# LOUPEDECK MARKETPLACE SETTINGS
+# ==================================================================================================
+
+license: MIT
+
+licenseUrl: https://opensource.org/licenses/MIT
+
+

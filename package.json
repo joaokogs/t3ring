@@ -1,0 +1,18 @@
+{
+	"name": "t3-rings",
+	"version": "0.1.0",
+	"private": true,
+	"description": "T3 Code quick actions for the Logitech Actions Ring and MX Keypad.",
+	"type": "module",
+	"scripts": {
+		"assets": "node scripts/icons.mjs && node scripts/profile.mjs",
+		"profile": "node scripts/profile.mjs",
+		"build": "node scripts/build.mjs",
+		"pack": "node scripts/pack.mjs",
+		"deploy": "node scripts/pack.mjs --install"
+	},
+	"devDependencies": {
+		"@resvg/resvg-js": "2.6.2"
+	},
+	"license": "MIT"
+}
